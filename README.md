@@ -62,3 +62,4 @@ Learn the modulation matrix before you touch presets. Assign one LFO to cutoff, 
 Reveal Sound Spire is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behaviour and available features depend on the version installed and the host DAW.
 
 <!-- m:659634dd05 -->
+
